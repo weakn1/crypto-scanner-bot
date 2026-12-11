@@ -1,0 +1,24 @@
+{
+  "name": "crypto-scanner",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@neabyte/chart-to-image": "^1.1.5",
+    "ccxt": "^4.5.92",
+    "chart.js": "^4.6.1",
+    "chartjs-chart-financial": "^0.2.1",
+    "chartjs-node-canvas": "^5.0.0",
+    "chartjs-plugin-annotation": "^3.1.0",
+    "dotenv": "^18.0.10",
+    "node-telegram-bot-api": "^1.1.2",
+    "trading-signals": "^8.3.0"
+  }
+}

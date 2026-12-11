@@ -1,7 +1,7 @@
 # Crypto Scanner Bot (SMC Structure)
 
 A professional Telegram bot that scans top crypto pairs for Supply & Demand zones, CHoCH, and FVG setups based on Market Structure. It sends both text signals and generated Candlestick charts.
-
+![Crypto Scanner Bot](https://raw.githubusercontent.com/weakn1/crypto-scanner-bot/f5d4a75d8aa7821ca199f098e8cf9fa480de8dad/c-scanner1.jpg)
 ## ⚠️ System Requirements & Native Dependencies
 
 This project uses `chartjs-node-canvas` to generate chart images, which relies on the native `canvas` library. You **must** have the following installed on your system before running `npm install`:

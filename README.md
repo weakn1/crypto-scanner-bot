@@ -111,3 +111,21 @@ The core logic is in `strategy.js`. You can modify the `buildSetupName` function
 *   **Zone Age:** Change `ZONE_MAX_AGE` in `strategy.js` to filter how old a zone can be.
 *   **CHoCH/FVG Sensitivity:** Look for `chochMaxAge` and `fvgMaxAge` inside the `checkStrategy` function.
 *   **Add New Indicators:** You can import `RSI` or `MACD` from the `trading-signals` library (already installed) and add them to the `checkStrategy` function.
+
+
+
+
+---
+
+## 📬 Contact & Support
+
+If you have any questions, need help setting up the bot, or want to report a bug, feel free to reach out:
+
+*   **Telegram:** [@thetwlv](https://t.me/thetwlv)
+
+## ☕ Support the Project
+
+If you find this project useful and want to support its development, you can send **SOL (Solana)** to the address below. Your support is greatly appreciated!
+
+**Solana Wallet Address:**
+CJtVghs1LVJre96gPGEUuTinVTCytc6FpvwBwHZ5ee7S
